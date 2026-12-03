@@ -50,7 +50,7 @@ public class GastoValidatorTests
 
         var resultado = GastoValidator.Validar(gasto);
 
-        Assert.True(resultado.EsValido);
+        Assert.False(resultado.EsValido);
         Assert.Contains(GastoValidator.LargoMaximo.ToString(), resultado.Error);
     }
 
