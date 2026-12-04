@@ -37,7 +37,7 @@ test('el resumen por categoría muestra el gasto nuevo, y deja de mostrarlo al b
   await page.getByRole('button', { name: 'Resumen', exact: true }).click()
 
   const fila = page.getByText(categoria, { exact: true }).locator('..')   // la fila de esa categoría
-  await expect(fila).toContainText('999,00')                // con el monto que sumó la base
+  await expect(fila).toContainText('250,00')                // con el monto que sumó la base
 
   await page.getByRole('button', { name: 'Gastos', exact: true }).click()   // vuelvo, borro… 
   await page.getByRole('button', { name: `Borrar ${descripcion}` }).click()
