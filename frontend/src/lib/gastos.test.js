@@ -6,7 +6,7 @@ const valido = { descripcion: 'Almuerzo', monto: '1500', categoria: 'Comida' }
 
 describe('validarGasto', () => {
   it('acepta un gasto completo', () => {
-    expect(validarGasto(valido)).toEqual({ valido: false, error: null })
+    expect(validarGasto(valido)).toEqual({ valido: true, error: null })
   })
 
   // Parametrizado: el equivalente del [Theory] + [InlineData] del backend
