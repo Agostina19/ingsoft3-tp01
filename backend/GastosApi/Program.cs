@@ -41,8 +41,6 @@ using (var scope = app.Services.CreateScope())
 // Lo usa el healthcheck de Docker y sirve para saber "si esto contesta, anda".
 app.MapMethods("/health", new[] { "GET", "HEAD" }, () => Results.Ok(new { status = "ok" }));
 
-// TEMPORAL (final): para ver un error llegar a Sentry. Se saca después.
-app.MapGet("/api/falla", string () => throw new InvalidOperationException("Falla de prueba para el final"));
 
 // ── CRUD de gastos ──────────────────────────────────────────────────────────
 
