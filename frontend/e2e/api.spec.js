@@ -22,7 +22,7 @@ test('el alta guarda el gasto en la base, y el borrado lo saca', async ({ reques
   const alta = await request.post(`${API}/api/gastos`, {
     data: { descripcion, monto: 123.45, categoria: 'Prueba' },
   })
-  expect(alta.status()).toBe(200)                          // la api dice «creado»
+  expect(alta.status()).toBe(201)                          // la api dice «creado»
   const creado = await alta.json()
 
   const lista = await listar(request)                      // y la BASE lo devuelve
